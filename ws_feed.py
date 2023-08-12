@@ -16,3 +16,4 @@ class PriceFeed:
     def on_price(self, callback: Callable):
         """Register price update callback"""
         self.callbacks.append(callback)
+# Performance optimization
