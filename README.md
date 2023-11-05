@@ -7,3 +7,4 @@ Real-time price feed aggregator using WebSocket connections.
 - Automatic reconnection
 - Price normalization
 - Low latency
+# Documentation
